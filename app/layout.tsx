@@ -14,14 +14,14 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Book Tracker",
-  description: "Week 4 full stack book tracker frontend",
+  title: "Movie Tracker",
+  description: "A full stack movie watchlist and review tracker",
 };
 
 const navLinks = [
   { href: "/", label: "Home" },
-  { href: "/books", label: "My Books" },
-  { href: "/books/new", label: "Add Book" },
+  { href: "/movies", label: "Movies" },
+  { href: "/movies/new", label: "Add Movie" },
 ];
 
 export default function RootLayout({
@@ -40,10 +40,10 @@ export default function RootLayout({
             <div className="flex flex-col gap-4 px-6 py-5 sm:flex-row sm:items-center sm:justify-between">
               <div>
                 <Link href="/" className="text-xl font-semibold tracking-tight">
-                  Book Tracker
+                  Movie Tracker
                 </Link>
                 <p className="text-sm text-stone-600">
-                  Next.js + FastAPI + PostgreSQL integration lab
+                  Next.js + FastAPI + PostgreSQL full stack project
                 </p>
               </div>
               <nav className="flex flex-wrap gap-3 text-sm font-medium">
@@ -51,7 +51,7 @@ export default function RootLayout({
                   <Link
                     key={link.href}
                     href={link.href}
-                    className="rounded-full border border-stone-300 px-4 py-2 transition hover:border-emerald-500 hover:text-emerald-700"
+                    className="rounded-full border border-stone-300 px-4 py-2 transition hover:border-cyan-500 hover:text-cyan-700"
                   >
                     {link.label}
                   </Link>
@@ -61,7 +61,7 @@ export default function RootLayout({
           </header>
           <main className="flex-1 px-6 py-10">{children}</main>
           <footer className="border-t border-stone-200 px-6 py-5 text-sm text-stone-500">
-            Week 4 Lab: Databases & Full Stack Integration
+            Movie Tracker Project 2 for CSE552
           </footer>
         </div>
       </body>
