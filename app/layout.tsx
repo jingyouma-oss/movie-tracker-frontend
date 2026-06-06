@@ -21,6 +21,7 @@ export const metadata: Metadata = {
 const navLinks = [
   { href: "/", label: "Home" },
   { href: "/movies", label: "Movies" },
+  { href: "/chat", label: "AI Chat" },
   { href: "/movies/new", label: "Add Movie" },
 ];
 
